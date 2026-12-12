@@ -1,0 +1,40 @@
+name: Weekly E-Nav Tariff Sync
+
+on:
+  schedule:
+    # Jeden Montag um 04:00 UTC (05:00/06:00 MEZ/MESZ)
+    - cron: '0 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-tariffs:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run tariff sync & validation
+        run: |
+          python3 scripts/sync_tariffs.py
+          python3 -m json.tool tariffs.json > /dev/null
+
+      - name: Commit updated tariffs.json if changed
+        run: |
+          if git diff --quiet tariffs.json; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add tariffs.json
+          git commit -m "Auto-update EV charging tariffs ($(date -u +%Y-%m-%d))"
+          git push origin main

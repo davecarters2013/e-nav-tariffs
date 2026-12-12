@@ -1,0 +1,731 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-12",
+  "source": "GoingElectric.de & Betreiber-Tarife",
+  "operatorAdHocPrices": {
+    "ionity": 0.69,
+    "enbw": 0.56,
+    "aral_pulse": 0.69,
+    "fastned": 0.73,
+    "ewe_go": 0.52,
+    "ewe_go_hochtief": 0.52,
+    "tesla": 0.56,
+    "shell": 0.52,
+    "allego": 0.73,
+    "eon_drive": 0.65,
+    "vattenfall": 0.62,
+    "mer": 0.69,
+    "pfalzwerke": 0.64,
+    "citywatt": 0.62,
+    "jet_strom": 0.49,
+    "aldi_sued": 0.39,
+    "aldi_nord": 0.44,
+    "lidl_kaufland": 0.48,
+    "kaufland": 0.44,
+    "edeka": 0.48,
+    "tank_und_rast": 0.65,
+    "comfortcharge": 0.64,
+    "mercedes_hpc": 0.59,
+    "porsche_charging": 0.69,
+    "audi_charging": 0.59,
+    "elli": 0.65,
+    "maingau_energie": 0.62,
+    "avia_volt": 0.59,
+    "q1_energie": 0.59,
+    "westfalen_ag": 0.62,
+    "baywa": 0.59,
+    "db_energie": 0.58,
+    "total_energies": 0.62,
+    "orlen": 0.62,
+    "wirelane": 0.65,
+    "qwello": 0.59,
+    "compleo": 0.62,
+    "mennekes": 0.59,
+    "chargepoint": 0.65,
+    "evbox": 0.65,
+    "virta": 0.62,
+    "monta": 0.59,
+    "parkstrom": 0.59,
+    "contipark": 0.59,
+    "ubitricity": 0.55,
+    "ladenetz": 0.55,
+    "ladeverbund_plus": 0.54,
+    "thuega": 0.55,
+    "berliner_stadtwerke": 0.54,
+    "stromnetz_hamburg": 0.54,
+    "swm_muenchen": 0.55,
+    "rhein_energie_tanke": 0.56,
+    "enercity": 0.55,
+    "mainova": 0.56,
+    "mvv_emotion": 0.58,
+    "sw_stuttgart": 0.56,
+    "sw_leipzig": 0.55,
+    "sw_muenster": 0.55,
+    "sw_augsburg": 0.55,
+    "sw_kiel": 0.55,
+    "sw_rostock": 0.55,
+    "sw_heidelberg": 0.55,
+    "sw_tuebingen": 0.55,
+    "swb_energie": 0.56,
+    "dew21": 0.56,
+    "bs_energy": 0.59,
+    "wsw_wuppertal": 0.62,
+    "eins_energie": 0.55,
+    "sachsen_energie": 0.56,
+    "teag_mobil": 0.55,
+    "wemag": 0.58,
+    "suewag": 0.59,
+    "eam": 0.56,
+    "ewp_potsdam": 0.55,
+    "allgaeu_strom": 0.56,
+    "enbw_odr": 0.56,
+    "new_energie": 0.56,
+    "avacon": 0.59,
+    "smatrics": 0.62,
+    "oamtc": 0.55,
+    "da_emobil": 0.59,
+    "omv_emotion": 0.59,
+    "wien_energie_tanke": 0.55,
+    "evn": 0.65,
+    "energie_steiermark": 0.58,
+    "energie_ag": 0.58,
+    "kelag": 0.59,
+    "tiwag": 0.56,
+    "salzburg_ag": 0.58,
+    "linz_ag": 0.58,
+    "vlotte": 0.55,
+    "ella": 0.59,
+    "moon": 0.59,
+    "gofast": 0.62,
+    "swisscharge": 0.64,
+    "move_ch": 0.65,
+    "migrol": 0.59,
+    "amag": 0.62,
+    "plug_n_roll": 0.62,
+    "evpass": 0.64,
+    "electra": 0.54,
+    "iecharge": 0.3,
+    "engie_vianeo": 0.59,
+    "izivia": 0.52,
+    "driveco": 0.55,
+    "power_dot": 0.58,
+    "freshmile_cpo": 0.56,
+    "eneco": 0.62,
+    "blue_corner": 0.62,
+    "chargy": 0.54,
+    "free_to_x": 0.79,
+    "enel_x": 0.75,
+    "be_charge": 0.72,
+    "atlante": 0.68,
+    "iberdrola": 0.59,
+    "zunder": 0.55,
+    "endesa": 0.6,
+    "wenea": 0.59,
+    "acciona": 0.55,
+    "recharge_nordic": 0.58,
+    "circle_k": 0.56,
+    "clever": 0.59,
+    "eviny": 0.56,
+    "kople": 0.56,
+    "uno_x": 0.52,
+    "okq8": 0.56,
+    "norlys": 0.55,
+    "spirii": 0.58,
+    "greenway": 0.65,
+    "ekoen": 0.54,
+    "cez": 0.58,
+    "pre_point": 0.56,
+    "mol_plugee": 0.59,
+    "zse": 0.59,
+    "eleport": 0.56,
+    "ignitis_on": 0.55,
+    "enefit_volt": 0.55,
+    "gridserve": 0.85,
+    "osprey": 0.82,
+    "geniepoint": 0.79
+  },
+  "tariffs": {
+    "powerpass_free": {
+      "displayName": "Škoda Powerpass Charge Free",
+      "region": "Europa",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.65,
+      "dcRoamingEurPerKwh": 0.69
+    },
+    "powerpass_faster": {
+      "displayName": "Škoda Powerpass Charge Faster",
+      "region": "Europa",
+      "monthlyFeeEur": 14.99,
+      "dcOwnEurPerKwh": 0.45,
+      "dcRoamingEurPerKwh": 0.62
+    },
+    "elli_highway": {
+      "displayName": "Elli Drive Highway",
+      "region": "Europa",
+      "monthlyFeeEur": 14.99,
+      "dcOwnEurPerKwh": 0.45,
+      "dcRoamingEurPerKwh": 0.62
+    },
+    "elli_charge_fuel": {
+      "displayName": "Elli Charge&Fuel Card & App",
+      "region": "Europa",
+      "monthlyFeeEur": 4.17,
+      "dcOwnEurPerKwh": 0.55,
+      "dcRoamingEurPerKwh": 0.65
+    },
+    "vw_we_charge": {
+      "displayName": "VW We Charge",
+      "region": "Europa",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.59,
+      "dcRoamingEurPerKwh": 0.69
+    },
+    "audi_charging": {
+      "displayName": "Audi charging (Basic/Plus/Pro)",
+      "region": "Europa",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.49,
+      "dcRoamingEurPerKwh": 0.65
+    },
+    "porsche_charging_service": {
+      "displayName": "Porsche Charging Service",
+      "region": "Europa",
+      "monthlyFeeEur": 19.99,
+      "dcOwnEurPerKwh": 0.39,
+      "dcRoamingEurPerKwh": 0.64
+    },
+    "bmw_charging_flex": {
+      "displayName": "BMW Charging Flex",
+      "region": "Europa",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.62,
+      "dcRoamingEurPerKwh": 0.68
+    },
+    "bmw_charging_active": {
+      "displayName": "BMW Charging Active",
+      "region": "Europa",
+      "monthlyFeeEur": 4.99,
+      "dcOwnEurPerKwh": 0.49,
+      "dcRoamingEurPerKwh": 0.61
+    },
+    "mercedes_me_s": {
+      "displayName": "Mercedes me Charge S",
+      "region": "Europa",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.59,
+      "dcRoamingEurPerKwh": 0.69
+    },
+    "mercedes_me_m": {
+      "displayName": "Mercedes me Charge M",
+      "region": "Europa",
+      "monthlyFeeEur": 4.9,
+      "dcOwnEurPerKwh": 0.49,
+      "dcRoamingEurPerKwh": 0.62
+    },
+    "mercedes_me_l": {
+      "displayName": "Mercedes me Charge L",
+      "region": "Europa",
+      "monthlyFeeEur": 12.9,
+      "dcOwnEurPerKwh": 0.39,
+      "dcRoamingEurPerKwh": 0.56
+    },
+    "kia_charge": {
+      "displayName": "Kia Charge",
+      "region": "Europa",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.58,
+      "dcRoamingEurPerKwh": 0.68
+    },
+    "hyundai_charge": {
+      "displayName": "Charge myHyundai",
+      "region": "Europa",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.58,
+      "dcRoamingEurPerKwh": 0.68
+    },
+    "enbw_l": {
+      "displayName": "EnBW mobility+ Ladetarif L",
+      "region": "DE/AT/CH",
+      "monthlyFeeEur": 11.99,
+      "dcOwnEurPerKwh": 0.39,
+      "dcRoamingEurPerKwh": 0.68
+    },
+    "enbw_m": {
+      "displayName": "EnBW mobility+ Ladetarif M",
+      "region": "DE/AT/CH",
+      "monthlyFeeEur": 5.99,
+      "dcOwnEurPerKwh": 0.46,
+      "dcRoamingEurPerKwh": 0.68
+    },
+    "enbw_vorteil": {
+      "displayName": "EnBW mobility+ Vorteils-Tarif",
+      "region": "DE/AT/CH",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.5,
+      "dcRoamingEurPerKwh": 0.56
+    },
+    "enbw_s": {
+      "displayName": "EnBW mobility+ Ladetarif S",
+      "region": "DE/AT/CH",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.56,
+      "dcRoamingEurPerKwh": 0.7
+    },
+    "maingau": {
+      "displayName": "MAINGAU Autostrom",
+      "region": "Europa",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.62,
+      "dcRoamingEurPerKwh": 0.62
+    },
+    "maingau_energie": {
+      "displayName": "MAINGAU Autostrom (Energiekunde)",
+      "region": "Europa",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.52,
+      "dcRoamingEurPerKwh": 0.52
+    },
+    "ewe_go": {
+      "displayName": "EWE Go App / Ladetarif",
+      "region": "DE/EU",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.52,
+      "dcRoamingEurPerKwh": 0.62
+    },
+    "shell_card": {
+      "displayName": "Shell Recharge Basic",
+      "region": "Europa",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.52,
+      "dcRoamingEurPerKwh": 0.69
+    },
+    "shell_edeal": {
+      "displayName": "Shell Recharge e-Deal Abo",
+      "region": "Europa",
+      "monthlyFeeEur": 4.99,
+      "dcOwnEurPerKwh": 0.44,
+      "dcRoamingEurPerKwh": 0.67
+    },
+    "ionity_passport": {
+      "displayName": "IONITY Passport Power",
+      "region": "Europa",
+      "monthlyFeeEur": 11.99,
+      "dcOwnEurPerKwh": 0.39,
+      "dcRoamingEurPerKwh": 0.69
+    },
+    "ionity_motion": {
+      "displayName": "IONITY Passport Motion",
+      "region": "Europa",
+      "monthlyFeeEur": 5.99,
+      "dcOwnEurPerKwh": 0.49,
+      "dcRoamingEurPerKwh": 0.69
+    },
+    "tesla_member": {
+      "displayName": "Tesla Supercharger Mitgliedschaft",
+      "region": "Europa",
+      "monthlyFeeEur": 9.99,
+      "dcOwnEurPerKwh": 0.44,
+      "dcRoamingEurPerKwh": 0.69
+    },
+    "tesla_free": {
+      "displayName": "Tesla Supercharger Zugang (ohne Abo)",
+      "region": "Europa",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.56,
+      "dcRoamingEurPerKwh": 0.69
+    },
+    "fastned_gold": {
+      "displayName": "Fastned Gold Member",
+      "region": "NL/DE/FR/BE/CH",
+      "monthlyFeeEur": 11.99,
+      "dcOwnEurPerKwh": 0.51,
+      "dcRoamingEurPerKwh": 0.73
+    },
+    "adac_echarge": {
+      "displayName": "ADAC e-Charge (Aral pulse)",
+      "region": "DE/EU",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.57,
+      "dcRoamingEurPerKwh": 0.69
+    },
+    "aral_pulse_pro": {
+      "displayName": "Aral pulse / bp pulse Abo",
+      "region": "DE/EU",
+      "monthlyFeeEur": 9.99,
+      "dcOwnEurPerKwh": 0.49,
+      "dcRoamingEurPerKwh": 0.69
+    },
+    "lidl_kaufland": {
+      "displayName": "Lidl Plus App",
+      "region": "DE/EU",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.44,
+      "dcRoamingEurPerKwh": 0.69
+    },
+    "kaufland_app": {
+      "displayName": "Kaufland App (eCharge)",
+      "region": "DE/EU",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.44,
+      "dcRoamingEurPerKwh": 0.69
+    },
+    "aldi_sued": {
+      "displayName": "ALDI SÜD Direktzahlung",
+      "region": "DE",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.39,
+      "dcRoamingEurPerKwh": 0.69
+    },
+    "aldi_nord": {
+      "displayName": "ALDI Nord Direktzahlung",
+      "region": "DE",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.44,
+      "dcRoamingEurPerKwh": 0.69
+    },
+    "jet_strom_app": {
+      "displayName": "JET Strom (Karte/App)",
+      "region": "DE/AT",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.49,
+      "dcRoamingEurPerKwh": 0.69
+    },
+    "edeka_laden": {
+      "displayName": "EDEKA Laden",
+      "region": "DE",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.48,
+      "dcRoamingEurPerKwh": 0.69
+    },
+    "vattenfall_incharge": {
+      "displayName": "Vattenfall InCharge",
+      "region": "DE/NL/SE",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.54,
+      "dcRoamingEurPerKwh": 0.62
+    },
+    "eon_drive_card": {
+      "displayName": "E.ON Drive Ladekarte",
+      "region": "Europa",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.55,
+      "dcRoamingEurPerKwh": 0.68
+    },
+    "mvv_emotion": {
+      "displayName": "MVV eMotion",
+      "region": "DE/EU",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.54,
+      "dcRoamingEurPerKwh": 0.59
+    },
+    "eins_emobil": {
+      "displayName": "eins E-Mobil Ladekarte + App",
+      "region": "DE",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.55,
+      "dcRoamingEurPerKwh": 0.64
+    },
+    "bs_energy_loewenladen": {
+      "displayName": "BS|ENERGY Löwenladen",
+      "region": "DE",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.59,
+      "dcRoamingEurPerKwh": 0.65
+    },
+    "wsw_strom_emobil": {
+      "displayName": "WSW Strom eMobil",
+      "region": "DE",
+      "monthlyFeeEur": 5.0,
+      "dcOwnEurPerKwh": 0.62,
+      "dcRoamingEurPerKwh": 0.75
+    },
+    "ladenetz_card": {
+      "displayName": "ladenetz.de (Stadtwerke-Karte)",
+      "region": "DE/EU",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.52,
+      "dcRoamingEurPerKwh": 0.64
+    },
+    "ladeverbund_plus_card": {
+      "displayName": "Ladeverbund+ (N-ERGIE / Franken)",
+      "region": "DE",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.5,
+      "dcRoamingEurPerKwh": 0.64
+    },
+    "swm_muenchen_card": {
+      "displayName": "SWM Ladekarte (München)",
+      "region": "DE",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.49,
+      "dcRoamingEurPerKwh": 0.64
+    },
+    "rhein_energie_tanke_card": {
+      "displayName": "RheinEnergie TankE-Netzwerk",
+      "region": "DE",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.52,
+      "dcRoamingEurPerKwh": 0.65
+    },
+    "enercity_easygo": {
+      "displayName": "enercity easyGo",
+      "region": "DE",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.52,
+      "dcRoamingEurPerKwh": 0.64
+    },
+    "mainova_card": {
+      "displayName": "Mainova Ladekarte",
+      "region": "DE",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.54,
+      "dcRoamingEurPerKwh": 0.65
+    },
+    "berliner_stadtwerke_card": {
+      "displayName": "Berliner Stadtwerke Ladekarte",
+      "region": "DE",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.52,
+      "dcRoamingEurPerKwh": 0.64
+    },
+    "sachsen_energie_card": {
+      "displayName": "SachsenEnergie LadeApp",
+      "region": "DE",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.53,
+      "dcRoamingEurPerKwh": 0.64
+    },
+    "teag_mobil_card": {
+      "displayName": "TEAG Mobil Ladekarte",
+      "region": "DE",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.49,
+      "dcRoamingEurPerKwh": 0.63
+    },
+    "lichtblick_fahrstrom": {
+      "displayName": "LichtBlick FahrStrom",
+      "region": "DE",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.56,
+      "dcRoamingEurPerKwh": 0.64
+    },
+    "thuega_eroaming": {
+      "displayName": "Thüga Ladekarte (eRoaming)",
+      "region": "DE",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.52,
+      "dcRoamingEurPerKwh": 0.64
+    },
+    "dkv_card_charge": {
+      "displayName": "DKV Card +Charge",
+      "region": "Europa",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.59,
+      "dcRoamingEurPerKwh": 0.64
+    },
+    "uta_echarge": {
+      "displayName": "UTA eCharge",
+      "region": "Europa",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.59,
+      "dcRoamingEurPerKwh": 0.65
+    },
+    "monta_app": {
+      "displayName": "Monta Charge App",
+      "region": "Europa",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.54,
+      "dcRoamingEurPerKwh": 0.62
+    },
+    "virta_app": {
+      "displayName": "Virta App / RFID",
+      "region": "Europa",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.55,
+      "dcRoamingEurPerKwh": 0.65
+    },
+    "smatrics_card": {
+      "displayName": "SMATRICS EnBW / Direct",
+      "region": "AT",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.52,
+      "dcRoamingEurPerKwh": 0.68
+    },
+    "oamtc_epower_card": {
+      "displayName": "ÖAMTC ePower",
+      "region": "AT",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.52,
+      "dcRoamingEurPerKwh": 0.65
+    },
+    "wien_energie_tanke_start": {
+      "displayName": "Wien Energie Tanke START",
+      "region": "AT",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.52,
+      "dcRoamingEurPerKwh": 0.65
+    },
+    "emc_ladekarte": {
+      "displayName": "EMC Ladekarte (Österreich)",
+      "region": "AT",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.52,
+      "dcRoamingEurPerKwh": 0.62
+    },
+    "evn_autoladen": {
+      "displayName": "EVN Strom-Tankkarte / Autoladen",
+      "region": "AT",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.65,
+      "dcRoamingEurPerKwh": 0.69
+    },
+    "omv_emotion_app": {
+      "displayName": "OMV eMotion App",
+      "region": "AT/EU",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.55,
+      "dcRoamingEurPerKwh": 0.68
+    },
+    "energie_steiermark_card": {
+      "displayName": "Energie Steiermark Ladekarte",
+      "region": "AT",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.54,
+      "dcRoamingEurPerKwh": 0.65
+    },
+    "swisscharge_card": {
+      "displayName": "Swisscharge",
+      "region": "CH",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.56,
+      "dcRoamingEurPerKwh": 0.69
+    },
+    "tcs_echarge": {
+      "displayName": "TCS eCharge",
+      "region": "CH",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.58,
+      "dcRoamingEurPerKwh": 0.68
+    },
+    "migrol_fastcharge_card": {
+      "displayName": "Migrol Fastcharge / M-Charge",
+      "region": "CH",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.55,
+      "dcRoamingEurPerKwh": 0.68
+    },
+    "plug_n_roll_card": {
+      "displayName": "Plug'n Roll",
+      "region": "CH",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.57,
+      "dcRoamingEurPerKwh": 0.68
+    },
+    "move_ch_card": {
+      "displayName": "MOVE Comfort / Light",
+      "region": "CH",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.59,
+      "dcRoamingEurPerKwh": 0.69
+    },
+    "electroverse": {
+      "displayName": "Octopus Electroverse",
+      "region": "Europa",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.56,
+      "dcRoamingEurPerKwh": 0.62
+    },
+    "plugsurfing": {
+      "displayName": "Plugsurfing Ladekarte / App",
+      "region": "Europa",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.64,
+      "dcRoamingEurPerKwh": 0.68
+    },
+    "freshmile": {
+      "displayName": "Freshmile Pass",
+      "region": "FR/EU",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.54,
+      "dcRoamingEurPerKwh": 0.62
+    },
+    "chargemap": {
+      "displayName": "Chargemap Pass",
+      "region": "FR/EU",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.59,
+      "dcRoamingEurPerKwh": 0.69
+    },
+    "electra_plus": {
+      "displayName": "Electra+ Abo",
+      "region": "FR/BE/IT/CH/AT",
+      "monthlyFeeEur": 4.99,
+      "dcOwnEurPerKwh": 0.39,
+      "dcRoamingEurPerKwh": 0.68
+    },
+    "enel_x_way": {
+      "displayName": "Enel X Way",
+      "region": "IT/ES",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.62,
+      "dcRoamingEurPerKwh": 0.72
+    },
+    "be_charge_plenitude": {
+      "displayName": "Plenitude On The Road (Be Charge)",
+      "region": "IT/EU",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.62,
+      "dcRoamingEurPerKwh": 0.72
+    },
+    "zunder_app": {
+      "displayName": "Zunder App / Abo",
+      "region": "ES/FR/PT",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.52,
+      "dcRoamingEurPerKwh": 0.66
+    },
+    "greenway_card": {
+      "displayName": "GreenWay Energia",
+      "region": "PL/SK",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.58,
+      "dcRoamingEurPerKwh": 0.69
+    },
+    "orlen_charge_app": {
+      "displayName": "ORLEN Charge App",
+      "region": "PL/DE/CZ",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.56,
+      "dcRoamingEurPerKwh": 0.68
+    },
+    "ad_hoc": {
+      "displayName": "Ad-hoc / Kreditkarte (ohne Ladekarte)",
+      "region": "Europa",
+      "monthlyFeeEur": 0.0,
+      "dcOwnEurPerKwh": 0.65,
+      "dcRoamingEurPerKwh": 0.65
+    }
+  },
+  "tariffOperatorOverrides": {
+    "powerpass_faster:ionity": 0.45,
+    "elli_highway:ionity": 0.45,
+    "enbw_l:enbw": 0.39,
+    "enbw_m:enbw": 0.46,
+    "enbw_vorteil:enbw": 0.5,
+    "enbw_s:enbw": 0.56,
+    "ewe_go:ewe_go": 0.52,
+    "ewe_go:ewe_go_hochtief": 0.52,
+    "ionity_passport:ionity": 0.39,
+    "ionity_motion:ionity": 0.49,
+    "adac_echarge:aral_pulse": 0.57,
+    "aral_pulse_pro:aral_pulse": 0.49,
+    "shell_card:shell": 0.52,
+    "shell_edeal:shell": 0.44,
+    "aldi_sued:aldi_sued": 0.39,
+    "aldi_nord:aldi_nord": 0.44,
+    "lidl_kaufland:lidl_kaufland": 0.44,
+    "kaufland_app:kaufland": 0.44,
+    "electra_plus:electra": 0.39,
+    "fastned_gold:fastned": 0.51
+  }
+}
