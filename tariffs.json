@@ -248,14 +248,14 @@
       "region": "DE/AT/CH",
       "monthlyFeeEur": 11.99,
       "dcOwnEurPerKwh": 0.39,
-      "dcRoamingEurPerKwh": 0.68
+      "dcRoamingEurPerKwh": 0.39
     },
     "enbw_m": {
       "displayName": "EnBW mobility+ Ladetarif M",
       "region": "DE/AT/CH",
       "monthlyFeeEur": 5.99,
       "dcOwnEurPerKwh": 0.46,
-      "dcRoamingEurPerKwh": 0.68
+      "dcRoamingEurPerKwh": 0.46
     },
     "enbw_vorteil": {
       "displayName": "EnBW mobility+ Vorteils-Tarif",
@@ -269,7 +269,7 @@
       "region": "DE/AT/CH",
       "monthlyFeeEur": 0.0,
       "dcOwnEurPerKwh": 0.56,
-      "dcRoamingEurPerKwh": 0.7
+      "dcRoamingEurPerKwh": 0.56
     },
     "maingau": {
       "displayName": "MAINGAU Autostrom",
@@ -290,7 +290,7 @@
       "region": "DE/EU",
       "monthlyFeeEur": 0.0,
       "dcOwnEurPerKwh": 0.52,
-      "dcRoamingEurPerKwh": 0.62
+      "dcRoamingEurPerKwh": 0.52
     },
     "shell_card": {
       "displayName": "Shell Recharge Basic",
@@ -359,7 +359,7 @@
       "displayName": "Lidl Plus App",
       "region": "DE/EU",
       "monthlyFeeEur": 0.0,
-      "dcOwnEurPerKwh": 0.44,
+      "dcOwnEurPerKwh": 0.29,
       "dcRoamingEurPerKwh": 0.69
     },
     "kaufland_app": {
@@ -436,7 +436,7 @@
       "displayName": "WSW Strom eMobil",
       "region": "DE",
       "monthlyFeeEur": 5.0,
-      "dcOwnEurPerKwh": 0.62,
+      "dcOwnEurPerKwh": 0.75,
       "dcRoamingEurPerKwh": 0.75
     },
     "ladenetz_card": {
@@ -723,9 +723,10 @@
     "shell_edeal:shell": 0.44,
     "aldi_sued:aldi_sued": 0.39,
     "aldi_nord:aldi_nord": 0.44,
-    "lidl_kaufland:lidl_kaufland": 0.44,
+    "lidl_kaufland:lidl_kaufland": 0.29,
     "kaufland_app:kaufland": 0.44,
     "electra_plus:electra": 0.39,
-    "fastned_gold:fastned": 0.51
+    "fastned_gold:fastned": 0.51,
+    "wsw_strom_emobil:wsw_wuppertal": 0.75
   }
 }
